@@ -1,0 +1,46 @@
+{
+  "name": "@codz/sdk",
+  "version": "0.1.0",
+  "description": "Official TypeScript/JavaScript SDK for the Codz REST API (usage, issue trackers, Cloud machines, webhooks, and zero-auth sandbox).",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://codz.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codz-com/codz-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/codz-com/codz-sdk/issues"
+  },
+  "keywords": [
+    "codz",
+    "sdk",
+    "api",
+    "ai-agents",
+    "coding-agents",
+    "mcp"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0"
+  }
+}
