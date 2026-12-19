@@ -1,4 +1,4 @@
-# `@codz/sdk` — Agent Notes
+# `codz-sdk` — Agent Notes
 
 Official zero-dependency TypeScript/JavaScript SDK for [Codz](https://codz.com).
 

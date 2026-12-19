@@ -1,5 +1,5 @@
 {
-  "name": "@codz/sdk",
+  "name": "codz-sdk",
   "version": "0.1.0",
   "description": "Official TypeScript/JavaScript SDK for the Codz REST API (usage, issue trackers, Cloud machines, webhooks, and zero-auth sandbox).",
   "license": "MIT",

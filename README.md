@@ -1,11 +1,11 @@
-# `@codz/sdk`
+# `codz-sdk`
 
 Official zero-dependency TypeScript/JavaScript client for the [Codz](https://codz.com) REST API.
 
 ## Usage
 
 ```ts
-import { CodzClient } from "@codz/sdk";
+import { CodzClient } from "codz-sdk";
 
 // Production (with an API key from https://codz.com/dashboard/api)
 const codz = new CodzClient({ apiKey: process.env.CODZ_API_KEY });
