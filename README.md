@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="https://codz.com/developers">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codz-com/codz-sdk/main/.github/assets/readme-dark.webp">
+      <img src="https://raw.githubusercontent.com/codz-com/codz-sdk/main/.github/assets/readme-light.webp" width="880" alt="A model kit still on its frame: a left brace, the Codz mark and a right brace, with moulded labels reading codz-sdk and TS.">
+    </picture>
+  </a>
+</p>
+
 # `codz-sdk`
 
 Official zero-dependency TypeScript/JavaScript client for the [Codz](https://codz.com) REST API.
